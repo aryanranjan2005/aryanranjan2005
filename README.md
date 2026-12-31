@@ -8,7 +8,7 @@
 <p align="center">
   <a href="https://aryanranjan.com"><img src="https://img.shields.io/badge/Website-aryanranjan.com-158b9f?style=for-the-badge" alt="Website"></a>
   <a href="https://linkedin.com/in/aryanranjan2005"><img src="https://img.shields.io/badge/LinkedIn-Connect-09556c?style=for-the-badge" alt="LinkedIn"></a>
-  <a href="mailto:aryanranjan2005@gmail.com"><img src="https://img.shields.io/badge/Email-Say_hello-09556c?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
+  <a href="mailto:ar@aryanranjan.com"><img src="https://img.shields.io/badge/Email-Say_hello-09556c?style=for-the-badge" alt="Email"></a>
   <a href="https://instagram.com/aryanranjan2005"><img src="https://img.shields.io/badge/Instagram-Follow-158b9f?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"></a>
 </p>
 
